@@ -1,5 +1,5 @@
 # Logs
-logs
+/logs/
 *.log
 npm-debug.log*
 yarn-debug.log*
@@ -68,7 +68,8 @@ web_modules/
 # dotenv environment variable files
 .env
 .env.*
-!.env.example
+*.env
+*.env.*
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -155,3 +156,29 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# NIFSERVER local settings and private data
+config/applications.json
+.hosting-dev/
+.vscode/
+*.tar.gz
+*.zip
+*.cnf
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+secrets/
+secrets.json
+git-token
+*.sqlite*
+*.db
+*.db-*
+*.sql
+*.sql.gz
+*.dump
+*.bak
+backups/
